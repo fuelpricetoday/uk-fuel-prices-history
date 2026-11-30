@@ -26,16 +26,17 @@ What the cleaning does:
 ## Files
 
 <!-- generated:start -->
-As of 2026-11-23: 1,453,038 daily station prices in 2 closed months, 8,158 filling stations, 78 days of UK averages since 2026-09-07.
+As of 2026-11-30: 2,249,684 daily station prices in 3 closed months, 8,163 filling stations, 85 days of UK averages since 2026-09-07.
 
 | File | Rows | Size | Period |
 |---|---:|---:|---|
-| [`uk-daily.csv`](data/uk-daily.csv) | 78 | 3 KB | 2026-09-07 to 2026-11-23 |
-| [`towns-daily.csv`](data/towns-daily.csv) | 56,777 | 3.8 MB | 2026-09-07 to 2026-11-23 |
-| [`stations.csv`](data/stations.csv) | 8,158 | 3.3 MB | current |
-| [`stations-changes.csv`](data/stations-changes.csv) | 160 | 32 KB | 2026-09-07 to 2026-11-23 |
+| [`uk-daily.csv`](data/uk-daily.csv) | 85 | 3 KB | 2026-09-07 to 2026-11-30 |
+| [`towns-daily.csv`](data/towns-daily.csv) | 61,958 | 4.2 MB | 2026-09-07 to 2026-11-30 |
+| [`stations.csv`](data/stations.csv) | 8,163 | 3.3 MB | current |
+| [`stations-changes.csv`](data/stations-changes.csv) | 172 | 35 KB | 2026-09-07 to 2026-11-30 |
 | [`history-2026-09.csv.gz`](data/history-2026-09.csv.gz) | 631,357 | 3.2 MB | 2026-09-07 to 2026-09-30 |
 | [`history-2026-10.csv.gz`](data/history-2026-10.csv.gz) | 821,681 | 3.1 MB | 2026-10-01 to 2026-10-31 |
+| [`history-2026-11.csv.gz`](data/history-2026-11.csv.gz) | 796,646 | 3.8 MB | 2026-11-01 to 2026-11-30 |
 
 The current month, updated every three hours, is on [fuelpricetoday.co.uk/data](https://fuelpricetoday.co.uk/data).
 
