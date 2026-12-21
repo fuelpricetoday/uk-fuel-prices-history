@@ -2,7 +2,7 @@
   "name": "uk-fuel-prices-history",
   "title": "UK fuel prices by filling station, daily",
   "homepage": "https://fuelpricetoday.co.uk/data",
-  "version": "2026-12-15",
+  "version": "2026-12-21",
   "licenses": [
     {
       "name": "OGL-UK-3.0",
@@ -22,7 +22,7 @@
       "path": "data/uk-daily.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 3828,
+      "bytes": 4049,
       "schema": {
         "fields": [
           {
@@ -57,7 +57,7 @@
       "path": "data/towns-daily.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 4901480,
+      "bytes": 5202897,
       "schema": {
         "fields": [
           {
@@ -108,7 +108,7 @@
       "path": "data/stations.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 3341476,
+      "bytes": 3343636,
       "schema": {
         "fields": [
           {
@@ -215,7 +215,7 @@
       "path": "data/stations-changes.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 37838,
+      "bytes": 40047,
       "schema": {
         "fields": [
           {

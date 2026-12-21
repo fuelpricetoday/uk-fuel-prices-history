@@ -26,14 +26,14 @@ What the cleaning does:
 ## Files
 
 <!-- generated:start -->
-As of 2026-12-15: 2,249,684 daily station prices in 3 closed months, 8,172 filling stations, 100 days of UK averages since 2026-09-07.
+As of 2026-12-21: 2,249,684 daily station prices in 3 closed months, 8,176 filling stations, 106 days of UK averages since 2026-09-07.
 
 | File | Rows | Size | Period |
 |---|---:|---:|---|
-| [`uk-daily.csv`](data/uk-daily.csv) | 100 | 4 KB | 2026-09-07 to 2026-12-15 |
-| [`towns-daily.csv`](data/towns-daily.csv) | 72,893 | 4.9 MB | 2026-09-07 to 2026-12-15 |
-| [`stations.csv`](data/stations.csv) | 8,172 | 3.3 MB | current |
-| [`stations-changes.csv`](data/stations-changes.csv) | 189 | 38 KB | 2026-09-07 to 2026-12-15 |
+| [`uk-daily.csv`](data/uk-daily.csv) | 106 | 4 KB | 2026-09-07 to 2026-12-21 |
+| [`towns-daily.csv`](data/towns-daily.csv) | 77,373 | 5.2 MB | 2026-09-07 to 2026-12-21 |
+| [`stations.csv`](data/stations.csv) | 8,176 | 3.3 MB | current |
+| [`stations-changes.csv`](data/stations-changes.csv) | 201 | 40 KB | 2026-09-07 to 2026-12-21 |
 | [`history-2026-09.csv.gz`](data/history-2026-09.csv.gz) | 631,357 | 3.2 MB | 2026-09-07 to 2026-09-30 |
 | [`history-2026-10.csv.gz`](data/history-2026-10.csv.gz) | 821,681 | 3.1 MB | 2026-10-01 to 2026-10-31 |
 | [`history-2026-11.csv.gz`](data/history-2026-11.csv.gz) | 796,646 | 3.8 MB | 2026-11-01 to 2026-11-30 |
